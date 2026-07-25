@@ -3,12 +3,26 @@ import "./App.css";
 function Navbar() {
   return (
     <>
+<<<<<<< HEAD
       <div className="navbar">
 
         <div className="logo">
           <img
             src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg"
             alt="Amazon"
+=======
+      <div className="flex justify-center items-center h-screen" >
+      <div className="bg-gray-200 w-100 p-4 rounded-3xl flex flex-col gap-5 items-center ">
+        <div>
+          <input
+
+            type="text"
+            placeholder="Enter Student Name"
+            value={studentName}
+            onChange={handleChange}
+            
+          className="border-2 outline-none rounded-2xl p-2"
+>>>>>>> a7595c9efaa02dc010b6d25eda34996f90caeebe
           />
         </div>
 
